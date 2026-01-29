@@ -1,7 +1,3 @@
-This is a complete, blog-style Markdown report detailing our journey from the theoretical math of 4D fractals to a functional, high-precision cryptographic system.
-
-***
-
 # The 4D Ghost in the Machine: Building a Quaternionic Julia Cipher
 
 ## Introduction: Moving Beyond 2D
